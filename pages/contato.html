@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfólio - Contato</title>
+  <!-- Reaproveitamos o MESMO arquivo CSS -->
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<!MENU PRINCIPAL>
+<header>
+  <nav>
+    <ul class="menu">
+      <li><a href="sobre.html">Sobre Mim</a></li>
+      <li><a href="formacao.html">Formação</a></li>
+      <li><a href="portfolio.html">Portfólio</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <button id="btn-tema">Alternar Tema Escuro</button>
+  </nav>
+</header>
+
+<!CONTATO - PRINCIPAL>
+<main>
+  <section id="contato">
+    <h1>Entre em Contato</h1>
+    <p>Preencha o formulário abaixo para me enviar uma mensagem.</p>
+
+    <!FORMULÁRIO>
+    <form id="form-contato">
+      <div class="campo">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome">
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+      </div>
+
+      <div class="campo">
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+      </div>
+
+      <button type="submit" id="btn-enviar">Enviar Mensagem</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 - Desenvolvido por João Vitor Ferreira</p>
+</footer>
+
+<!JAVASCRIPT>
+<script src="script.js"></script>
+</body>
+</html>
